@@ -112,6 +112,9 @@ venv/
 ENV/
 env.bak/
 venv.bak/
+=/
+3.7/
+python/
 
 # Spyder project settings
 .spyderproject
